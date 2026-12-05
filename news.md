@@ -7,6 +7,12 @@ description: Research news, awards, conference activities, software releases, an
 
 ## News &amp; Gallery
 
+<div class="news-item" id="n-2026-11-30">
+  <span class="news-date">2026-11-30</span>
+  <h3>Passed My Final Ph.D. Dissertation Defense</h3>
+  <p>On November 30, 2026, I successfully defended my Ph.D. dissertation, <em>“Interconversion of Angular Momentum for Magnetization Control and Thermal Transport.”</em></p>
+</div>
+
 <div class="news-item" id="n-2026-11-24">
   <span class="news-date">2026-11-24</span>
   <h3>Invited Seminar at Ewha Womans University</h3>
