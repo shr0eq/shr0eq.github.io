@@ -411,7 +411,7 @@ header .social {
 .research-feature__list { margin-bottom: 0; }
 
 @media screen and (max-width: 760px) {
-	.project-tab { flex: 1 1 0; text-align: center; }
+	.project-tab { flex: 1 1 0; min-width: 0; padding: 11px 8px 12px; font-size: 14px; line-height: 1.4; text-align: center; }
 	.research-feature__header h3 { font-size: 27px; }
 }
 

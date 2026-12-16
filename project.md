@@ -2,22 +2,56 @@
 layout: page
 title: Project
 permalink: /project/
-description: Research in magnon and spin-phonon transport, alongside scientific software and research tools developed by Won-Young Choi.
+description: Current interests in quantum computing, doctoral research in spintronics, and scientific software developed by Won-Young Choi.
 ---
 
 ## Projects
 
-Explore my work across fundamental spin-transport research and scientific software development.
+My current work focuses on quantum computing. During my Ph.D., I studied how spin and heat move through magnetic materials.
 
 <div class="project-tabs" role="tablist" aria-label="Project categories" data-project-tabs>
-  <button class="project-tab is-active" type="button" role="tab" id="tab-research"
-          aria-selected="true" aria-controls="panel-research" tabindex="0">Research</button>
+  <button class="project-tab is-active" type="button" role="tab" id="tab-quantum"
+          aria-selected="true" aria-controls="panel-quantum" tabindex="0">Quantum Computing</button>
+  <button class="project-tab" type="button" role="tab" id="tab-spintronics"
+          aria-selected="false" aria-controls="panel-spintronics" tabindex="-1">Spintronics (Ph.D.)</button>
   <button class="project-tab" type="button" role="tab" id="tab-develop"
           aria-selected="false" aria-controls="panel-develop" tabindex="-1">Develop</button>
 </div>
 
-<section class="project-tab-panel" id="panel-research" role="tabpanel"
-         aria-labelledby="tab-research" data-project-panel="research">
+<section class="project-tab-panel" id="panel-quantum" role="tabpanel" tabindex="0"
+         aria-labelledby="tab-quantum" data-project-panel="quantum">
+  <article class="research-feature">
+    <div class="research-feature__header">
+      <div class="project-feature__eyebrow">Current · Quantum Hardware</div>
+      <h3>Superconducting Quantum Computing</h3>
+    </div>
+    <div class="research-feature__media">
+      <video autoplay loop muted playsinline preload="metadata"
+             poster="/assets/images/project/research/superconducting-qubit-poster.jpg"
+             aria-label="Four microwave pulses rotate a transmon qubit’s state by 90 degrees each on the Bloch sphere, returning it to its initial state.">
+        <source src="/assets/images/project/research/superconducting-qubit.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="research-feature__body">
+      <p class="project-feature__lead">
+        I’m interested in how superconducting circuits store and process quantum
+        information. A central challenge is to shield qubits from noise while
+        keeping them connected to the signals we use to control and measure them.
+      </p>
+      <p class="project-feature__lead">
+        The animation shows a transmon. Its Josephson junction makes the energy
+        levels unevenly spaced, so a microwave pulse can selectively drive the
+        transition between the two lowest levels, |0⟩ and |1⟩. Each pulse shown
+        here rotates the state vector by 90° on the Bloch sphere. The first
+        creates an equal superposition of |0⟩ and |1⟩, and the second takes
+        the qubit to |1⟩.
+      </p>
+    </div>
+  </article>
+</section>
+
+<section class="project-tab-panel" id="panel-spintronics" role="tabpanel" tabindex="0"
+         aria-labelledby="tab-spintronics" data-project-panel="spintronics">
   <article class="research-feature">
     <div class="research-feature__header">
       <div class="project-feature__eyebrow">Spin–Orbit Coupling · Spin–Charge Conversion</div>
@@ -33,7 +67,7 @@ Explore my work across fundamental spin-transport research and scientific softwa
     <div class="research-feature__body">
       <p class="project-feature__lead">
         Spin–orbit coupling links an electron's spin to its motion through electric
-        fields in solids. My research uses SOC-driven transport to generate, manipulate,
+        fields in solids. My doctoral research used SOC-driven transport to generate, manipulate,
         and detect spin currents in magnetic heterostructures, connecting microscopic
         spin-dependent scattering to measurable electrical signals and magnetization dynamics.
       </p>
@@ -60,7 +94,7 @@ Explore my work across fundamental spin-transport research and scientific softwa
     <div class="research-feature__body">
         <p class="project-feature__lead">
           Magnons—collective excitations of ordered spins—can carry angular momentum
-          through electrically insulating antiferromagnets. My research examines how
+          through electrically insulating antiferromagnets. My doctoral research examined how
           the Néel-vector orientation and magnon coherence govern spin transmission
           across antiferromagnet/ferromagnet heterostructures.
         </p>
@@ -88,7 +122,7 @@ Explore my work across fundamental spin-transport research and scientific softwa
         <p class="project-feature__lead">
           Spin–phonon coupling links electronic spin dynamics to lattice vibrations,
           enabling angular momentum and energy to move between spin and phonon channels.
-          I study how this conversion influences nonequilibrium spin flow, damping, and
+          My doctoral research explored how this conversion influences nonequilibrium spin flow, damping, and
           thermal transport in magnetic heterostructures.
         </p>
         <ul class="project-feature__list research-feature__list">
@@ -100,7 +134,7 @@ Explore my work across fundamental spin-transport research and scientific softwa
   </article>
 </section>
 
-<section class="project-tab-panel" id="panel-develop" role="tabpanel"
+<section class="project-tab-panel" id="panel-develop" role="tabpanel" tabindex="0"
          aria-labelledby="tab-develop" data-project-panel="develop">
 <div class="project-feature">
   <div class="project-feature__header">
@@ -253,7 +287,7 @@ Explore my work across fundamental spin-transport research and scientific softwa
       var selected = panel.id === tab.getAttribute('aria-controls');
       panel.hidden = !selected;
       panel.querySelectorAll('video').forEach(function (video) {
-        if (selected) {
+        if (selected && !document.hidden && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
           var playAttempt = video.play();
           if (playAttempt && playAttempt.catch) playAttempt.catch(function () {});
         } else {
@@ -283,7 +317,17 @@ Explore my work across fundamental spin-transport research and scientific softwa
   });
 
   tablist.classList.add('is-ready');
-  var requested = window.location.hash === '#develop' ? tabs[1] : tabs[0];
-  activate(requested, false);
+  function activateFromHash() {
+    var category = window.location.hash.slice(1);
+    if (category === 'research') category = 'spintronics';
+    var requested = tabs.filter(function (tab) { return tab.id === 'tab-' + category; })[0];
+    activate(requested || tabs[0], false);
+  }
+
+  window.addEventListener('hashchange', activateFromHash);
+  document.addEventListener('visibilitychange', function () {
+    activate(tablist.querySelector('[aria-selected="true"]'), false);
+  });
+  activateFromHash();
 }());
 </script>
