@@ -23,6 +23,11 @@ Ph.D. student in Materials Science and Engineering at **Seoul National Universit
   {% endfor %}
 </ul>
 <nav id="home-news-pages" aria-label="News pages"></nav>
+<style>
+  #home-news-pages button { appearance: none; border: 0; border-radius: 0; box-shadow: none; background: transparent; padding: .25rem .4rem; color: #666; font: inherit; cursor: pointer; }
+  #home-news-pages button[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+  #home-news-pages button:hover { text-decoration: underline; }
+</style>
 <script>
 (() => {
   const items = Array.from(document.querySelectorAll('#home-news > li'));
@@ -33,7 +38,6 @@ Ph.D. student in Materials Science and Engineering at **Seoul National Universit
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = String(buttons.length + 1);
-    button.style.marginRight = '0.5rem';
     button.setAttribute('aria-controls', 'home-news');
     button.addEventListener('click', () => {
       items.forEach((item, index) => {
