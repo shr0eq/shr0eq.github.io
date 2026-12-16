@@ -2,7 +2,7 @@
 layout: page
 title: Curriculum Vitae
 permalink: /cv/
-description: Curriculum vitae of Won-Young Choi, Ph.D. candidate at Seoul National University and student researcher at KIST.
+description: Curriculum vitae of Won-Young Choi, Ph.D. student at Seoul National University and Engineer at SAIT.
 ---
 
 <section class="cv-intro">
@@ -10,9 +10,9 @@ description: Curriculum vitae of Won-Young Choi, Ph.D. candidate at Seoul Nation
 
 ## Curriculum Vitae
 
-**Won-Young Choi** — Ph.D. Candidate, Materials Science & Engineering, Seoul National University · Student Researcher, Korea Institute of Science and Technology (KIST).<br>
+**Won-Young Choi** — Ph.D. Student, Materials Science & Engineering, Seoul National University · Engineer, Samsung Advanced Institute of Technology (SAIT).<br>
 
-**Research areas:** Spintronics, Spin-orbit torques, Spin transport, Magnetic materials
+**Research areas:** Spintronics, Quantum Computing
 
 ## Education {#education}
 
@@ -34,7 +34,8 @@ description: Curriculum vitae of Won-Young Choi, Ph.D. candidate at Seoul Nation
 
 ## Research & Work Experience {#experience}
 
-- **Mar. 2023 – Present** – **Student Researcher**, Center for Semiconductor Technology, KIST, Seoul, Korea
+- **Dec. 16, 2026 – Present** — **Engineer**, Samsung Advanced Institute of Technology (SAIT)
+- **Mar. 2023 – Dec. 10, 2026** — **Student Researcher**, Center for Semiconductor Technology, KIST, Seoul, Korea
 - **Oct. 2021 – Feb. 2023** – **Research Intern**, Center for Spintronics, KIST, Seoul, Korea 
 - **Mar. 2021 – Aug. 2021** – **Visiting Researcher**, Kläui Lab, Johannes Gutenberg-Universität Mainz (JGU), Germany
 - **Mar. 2019 – Jun. 2020** – **Teaching Assistant**, Sogang University, Seoul, Korea
@@ -66,4 +67,4 @@ See the [full publication list &rarr;]({{ '/publications/' | relative_url }})
 - **Jan. 2018** — Dean's List Award (Top 3%), Sogang University
 - **2016–2017** — Honors Scholarship ($2,100), Sogang University
 
-<p style="margin-top:24px"><a href="/assets/CV_WYC_Revised_v12.pdf" target="_blank" rel="noopener">Download full CV (PDF) &rarr;</a></p>
+<p style="margin-top:24px"><a href="/assets/CV_WYC_Revised_v13.pdf" target="_blank" rel="noopener">Download full CV (PDF) &rarr;</a></p>

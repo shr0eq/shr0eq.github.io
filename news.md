@@ -7,6 +7,12 @@ description: Research news, awards, conference activities, software releases, an
 
 ## News &amp; Gallery
 
+<div class="news-item" id="n-2026-12-16">
+  <span class="news-date">2026-12-16</span>
+  <h3>Joined Samsung Advanced Institute of Technology</h3>
+  <p>On December 16, 2026, I joined Samsung Advanced Institute of Technology (SAIT) as an Engineer.</p>
+</div>
+
 <div class="news-item" id="n-2026-11-30">
   <span class="news-date">2026-11-30</span>
   <h3>Passed My Final Ph.D. Dissertation Defense</h3>

@@ -1,8 +1,8 @@
 title: Won-Young Choi
-tagline: Spintronics Researcher
+tagline: Engineer at SAIT
 author: Won-Young Choi
 email: 92wonychoi@kist.re.kr
-description: Ph.D. Candidate in Materials Science & Engineering at Seoul National University and Student Researcher at KIST. Research areas include spintronics, spin-orbit torques, spin transport, and magnetic materials.
+description: Engineer at Samsung Advanced Institute of Technology (SAIT) and Ph.D. student at Seoul National University. Research areas include spintronics and quantum computing.
 
 show_excerpts: false
 baseurl: ""
@@ -15,7 +15,7 @@ permalink: /posts/:title/
 
 texture:
   title: Won-Young Choi
-  tagline: Spintronics Researcher
+  tagline: Engineer at SAIT
   date_format: "%b %-d, %Y"
   style: black
   showNav: true
