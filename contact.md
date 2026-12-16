@@ -9,6 +9,6 @@ description: Contact Won-Young Choi for spintronics research collaborations, sci
 
 Open to collaborations, research discussions, and inquiries.
 
-- ✉ Email — [92wonychoi@kist.re.kr](mailto:92wonychoi@kist.re.kr)
+- ✉ Email — [wony.choi@samsung.net](mailto:wony.choi@samsung.net)
 - 💼 LinkedIn — [won-young-choi](https://www.linkedin.com/in/won-young-choi-77a8061b0/)
 - 📷 Instagram — [@shr0eq](https://www.instagram.com/shr0eq/?hl=en)
