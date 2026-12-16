@@ -27,9 +27,9 @@ My current work focuses on quantum computing. During my Ph.D., I studied how spi
     </div>
     <div class="research-feature__media">
       <video autoplay loop muted playsinline preload="metadata"
-             poster="/assets/images/project/research/superconducting-qubit-poster.jpg"
+             poster="/assets/images/project/research/superconducting-qubit-poster.jpg?v=2"
              aria-label="Four microwave pulses rotate a transmon qubit’s state by 90 degrees each on the Bloch sphere, returning it to its initial state.">
-        <source src="/assets/images/project/research/superconducting-qubit.mp4" type="video/mp4" />
+        <source src="/assets/images/project/research/superconducting-qubit.mp4?v=2" type="video/mp4" />
       </video>
     </div>
     <div class="research-feature__body">
