@@ -1,8 +1,8 @@
 title: Won-Young Choi
-tagline: Engineer at SAIT
+tagline: Quantum Computer Engineer
 author: Won-Young Choi
 email: 92wonychoi@kist.re.kr
-description: Engineer at Samsung Advanced Institute of Technology (SAIT) and Ph.D. student at Seoul National University. Research areas include spintronics and quantum computing.
+description: Quantum Computer Engineer at Samsung Advanced Institute of Technology (SAIT) and Ph.D. student at Seoul National University. Research areas include spintronics and quantum computing.
 
 show_excerpts: false
 baseurl: ""
@@ -15,7 +15,7 @@ permalink: /posts/:title/
 
 texture:
   title: Won-Young Choi
-  tagline: Engineer at SAIT
+  tagline: Quantum Computer Engineer
   date_format: "%b %-d, %Y"
   style: black
   showNav: true

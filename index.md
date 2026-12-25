@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Won-Young Choi
-description: Personal website of Won-Young Choi, Engineer at SAIT and Ph.D. student at Seoul National University.
+description: Personal website of Won-Young Choi, Quantum Computer Engineer at SAIT and Ph.D. student at Seoul National University.
 ---
 
 ## About
 
-I am an Engineer at **Samsung Advanced Institute of Technology (SAIT)** and a
+I am a Quantum Computer Engineer at **Samsung Advanced Institute of Technology (SAIT)** and a
 Ph.D. student in Materials Science and Engineering at **Seoul National University**.
 
 <p class="kw">Research Areas: Spintronics · Quantum Computing</p>
