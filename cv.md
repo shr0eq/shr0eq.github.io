@@ -1,8 +1,9 @@
 ---
 layout: page
-title: Curriculum Vitae
+title: Curriculum Vitae (CV)
 permalink: /cv/
-description: Curriculum vitae of Won-Young Choi, Ph.D. student at Seoul National University and Engineer at SAIT.
+description: "Curriculum vitae (CV) of Won-Young Choi: quantum computing at Samsung Advanced Institute of Technology (SAIT), education, spintronics research experience, awards, and academic background."
+image: /assets/images/profile-2.jpeg
 ---
 
 <section class="cv-intro">

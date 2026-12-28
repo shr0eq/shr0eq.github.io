@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Project
+title: Research Projects
 permalink: /project/
-description: Current interests in quantum computing, doctoral research in spintronics, and scientific software developed by Won-Young Choi.
+description: "Research projects and scientific software by Won-Young Choi, including quantum computing, spintronics, magnetization control, spin and heat transport."
 ---
 
 ## Projects

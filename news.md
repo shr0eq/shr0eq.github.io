@@ -2,7 +2,7 @@
 layout: page
 title: News & Gallery
 permalink: /news/
-description: Research news, awards, conference activities, software releases, and gallery updates from Won-Young Choi.
+description: "Research news, career updates, awards, invited talks, conference activities, and gallery updates from Won-Young Choi."
 ---
 
 ## News &amp; Gallery

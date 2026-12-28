@@ -2,7 +2,7 @@
 layout: page
 title: Contact
 permalink: /contact/
-description: Contact Won-Young Choi for spintronics research collaborations, scientific software, and related inquiries.
+description: "Contact Won-Young Choi, Quantum Computer Engineer at SAIT, for professional inquiries, research discussions, and collaborations."
 ---
 
 ## Contact

@@ -4,6 +4,43 @@
 <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:400,400i,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}?v=20260906-1">
 {% seo %}
+{% if page.profile_page %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://shr0eq.github.io/#profile",
+  "url": "https://shr0eq.github.io/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://shr0eq.github.io/#person",
+    "name": "Won-Young Choi",
+    "alternateName": "최원영",
+    "url": "https://shr0eq.github.io/",
+    "description": "Won-Young Choi (최원영), Quantum Computer Engineer at Samsung Advanced Institute of Technology (SAIT) and Ph.D. student at Seoul National University. Spintronics and quantum computing.",
+    "jobTitle": "Quantum Computer Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Samsung Advanced Institute of Technology (SAIT)"
+    },
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Seoul National University"
+    },
+    "knowsAbout": [
+      "Spintronics",
+      "Quantum Computing"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/won-young-choi-77a8061b0/",
+      "https://orcid.org/0000-0002-3734-0688",
+      "https://scholar.google.com/citations?user=NDs_xlsAAAAJ",
+      "https://www.instagram.com/shr0eq/"
+    ]
+  }
+}
+</script>
+{% endif %}
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DQ2C012R17"></script>
