@@ -1,5 +1,6 @@
 ---
 layout: page
+title: Quantum Computer Engineer at SAIT
 description: "Won-Young Choi (최원영), Quantum Computer Engineer at Samsung Advanced Institute of Technology (SAIT) and Ph.D. student at Seoul National University. Spintronics and quantum computing."
 profile_page: true
 image: /assets/images/profile-2.jpeg
