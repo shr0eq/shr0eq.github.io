@@ -1,0 +1,119 @@
+{% if site.analytics_measurement_id %}
+<script>
+(() => {
+  const measurementId = {{ site.analytics_measurement_id | jsonify }};
+  const storageKey = "wyc_analytics_opt_out";
+  const disableKey = "ga-disable-" + measurementId;
+  const pageUrl = new URL(window.location.href);
+  const preference = pageUrl.searchParams.get("analytics");
+  const isToggle = preference === "off" || preference === "on";
+
+  // Persist a browser-specific opt-out without fingerprinting or collecting IPs.
+  function readLocal() {
+    try { return localStorage.getItem(storageKey) === "1"; }
+    catch (_) { return false; }
+  }
+  function readCookie() {
+    try { return document.cookie.split(";").some(value => value.trim() === storageKey + "=1"); }
+    catch (_) { return false; }
+  }
+  function savePreference(off) {
+    try {
+      if (off) localStorage.setItem(storageKey, "1");
+      else localStorage.removeItem(storageKey);
+    } catch (_) {}
+    // Fall back to a first-party cookie when local storage is unavailable.
+    try {
+      const seconds = off && !readLocal() ? 31536000 : 0;
+      document.cookie = storageKey + (seconds ? "=1" : "=") +
+        "; Max-Age=" + seconds + "; Path=/; SameSite=Lax; Secure";
+    } catch (_) {}
+    return readLocal() || readCookie();
+  }
+
+  let excluded = readLocal() || readCookie();
+  if (isToggle) {
+    const requested = preference === "off";
+    const persisted = savePreference(requested);
+    excluded = requested || persisted;
+
+    // Remove the preference from the URL before Analytics is initialized.
+    pageUrl.searchParams.delete("analytics");
+    try { history.replaceState(history.state, "", pageUrl.pathname + pageUrl.search + pageUrl.hash); }
+    catch (_) {}
+
+    const message = requested
+      ? (persisted ? "Analytics off for this browser. Your visits are excluded." :
+                     "Analytics off for this page. Browser storage is unavailable.")
+      : (persisted ? "Analytics is still off. Clear this site's stored preference to re-enable it." :
+                     "Analytics on for this browser.");
+    document.addEventListener("DOMContentLoaded", () => {
+      const status = document.createElement("div");
+      status.setAttribute("role", "status");
+      status.textContent = message;
+      status.style.cssText = "position:fixed;bottom:16px;right:16px;z-index:9999;max-width:calc(100vw - 32px);box-sizing:border-box;padding:12px 16px;border-radius:6px;background:#222;color:#fff;font:14px/1.5 system-ui,sans-serif;box-shadow:0 2px 10px #0003";
+      document.body.appendChild(status);
+      setTimeout(() => status.remove(), 9000);
+    }, { once: true });
+  }
+
+  // Apply before any Google tag command. Do not load the library when opted out.
+  window[disableKey] = excluded;
+  if (excluded) return;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", measurementId);
+
+  const tag = document.createElement("script");
+  tag.async = true;
+  tag.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(measurementId);
+  document.head.appendChild(tag);
+
+  // A CV download is a link activation (including middle click), not a
+  // guarantee that the recipient saved or finished downloading the PDF.
+  // Keep these custom events separate from GA4's built-in enhanced measurement.
+  function trackLink(event) {
+    if (event.type === "click" && event.button !== 0) return;
+    if (event.type === "auxclick" && event.button !== 1) return;
+    if (!event.target || typeof event.target.closest !== "function") return;
+    const link = event.target.closest("a[href]");
+    if (!link) return;
+
+    let target;
+    try { target = new URL(link.href, window.location.href); }
+    catch (_) { return; }
+
+    const host = target.hostname.toLowerCase().replace(/^www\./, "");
+    let eventName;
+    const params = { send_to: measurementId };
+    if (target.origin === window.location.origin &&
+        /^\/assets\/CV[^/]*\.pdf$/i.test(target.pathname)) {
+      eventName = "cv_download";
+      params.file_name = target.pathname.split("/").pop();
+      params.file_extension = "pdf";
+    } else if (host === "doi.org" || host === "dx.doi.org") {
+      eventName = "doi_click";
+    } else if (host === "scholar.google.com") {
+      eventName = "scholar_click";
+    } else if (host === "orcid.org") {
+      eventName = "orcid_click";
+    } else if (host === "linkedin.com" && target.pathname.startsWith("/in/")) {
+      eventName = "linkedin_click";
+    } else if (host === "instagram.com") {
+      eventName = "instagram_click";
+    } else {
+      return;
+    }
+
+    // Omit query strings and fragments; collect no visitor identifiers here.
+    params.link_domain = host;
+    params.link_url = target.origin + target.pathname;
+    window.gtag("event", eventName, params);
+  }
+  document.addEventListener("click", trackLink, true);
+  document.addEventListener("auxclick", trackLink, true);
+})();
+</script>
+{% endif %}

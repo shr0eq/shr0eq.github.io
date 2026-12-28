@@ -8,6 +8,7 @@ description: "Won-Young Choi (최원영), Quantum Computer Engineer at Samsung A
 show_excerpts: false
 baseurl: ""
 url: "https://shr0eq.github.io"
+analytics_measurement_id: G-DQ2C012R17
 
 sass:
   sass_dir: _sass
