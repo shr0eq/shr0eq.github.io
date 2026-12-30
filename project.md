@@ -9,6 +9,8 @@ description: "Research projects and scientific software by Won-Young Choi, inclu
 
 My current work focuses on quantum computing. During my Ph.D., I studied how spin and heat move through magnetic materials.
 
+[View the research illustrations and animated image gallery]({{ '/project/illustrations/' | relative_url }}).
+
 <div class="project-tabs" role="tablist" aria-label="Project categories" data-project-tabs>
   <button class="project-tab is-active" type="button" role="tab" id="tab-quantum"
           aria-selected="true" aria-controls="panel-quantum" tabindex="0">Quantum Computing</button>
@@ -141,7 +143,7 @@ My current work focuses on quantum computing. During my Ph.D., I studied how spi
     <div class="project-feature__eyebrow">Research Tool · IMA/PMA · Python</div>
     <h3>Second-harmonic Hall SOT Analyzer</h3>
   </div>
-  <img class="project-feature__image" src="/assets/images/project/sot-analyzer-gui-en.png" alt="English interface of the second-harmonic Hall SOT Analyzer showing analysis settings and extracted torque efficiencies" />
+  <img class="project-feature__image" src="/assets/images/project/sot-analyzer-gui-en.png" alt="Screenshot of the English second-harmonic Hall spin–orbit torque analyzer interface showing analysis settings and extracted torque efficiencies" />
   <div class="project-feature__body">
     <p class="project-feature__lead">
       A desktop tool for extracting x-, y-, and z-spin damping-like and field-like
@@ -159,7 +161,7 @@ My current work focuses on quantum computing. During my Ph.D., I studied how spi
     <div class="project-feature__eyebrow">macOS · Version 7</div>
     <h3>Figure Creator</h3>
   </div>
-  <img class="project-feature__image" src="/assets/images/project/figure-creator-surface.png" alt="Colorful three-dimensional surface plot created with Figure Creator" />
+  <img class="project-feature__image" src="/assets/images/project/figure-creator-surface.png" alt="Three-dimensional colorful scientific surface plot generated using the Figure Creator desktop application" />
   <div class="project-feature__body">
     <p class="project-feature__lead">
       A desktop application for turning measurement data into clean,
@@ -200,11 +202,11 @@ My current work focuses on quantum computing. During my Ph.D., I studied how spi
   </div>
   <div class="project-feature__gallery">
     <figure>
-      <img src="/assets/images/project/macrospin-simulator/ima-trajectory.png" alt="Simulated in-plane magnetization trajectory on a Bloch sphere" />
+      <img src="/assets/images/project/macrospin-simulator/ima-trajectory.png" alt="Simulated in-plane macrospin magnetization trajectory displayed on a Bloch sphere" />
       <figcaption>In-plane magnetization trajectory</figcaption>
     </figure>
     <figure>
-      <img src="/assets/images/project/macrospin-simulator/precession-demo.gif" alt="Animated macrospin precession around an applied magnetic field" />
+      <img src="/assets/images/project/macrospin-simulator/precession-demo.gif" alt="Animated GIF of macrospin magnetization precessing around an applied magnetic field, from a Landau–Lifshitz–Gilbert simulation" />
       <figcaption>Macrospin precession dynamics</figcaption>
     </figure>
   </div>

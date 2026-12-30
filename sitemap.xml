@@ -3,7 +3,8 @@ layout: null
 permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>{{ '/' | absolute_url }}</loc>
   </url>
@@ -15,6 +16,65 @@ permalink: /sitemap.xml
   </url>
   <url>
     <loc>{{ '/project/' | absolute_url }}</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/research/superconducting-qubit-poster.jpg' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/research/spin-orbit-coupling-light-poster.jpg' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/research/magnon-transport-coherent-poster.jpg' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/research/spin-phonon-transport-poster.jpg' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/sot-analyzer-gui-en.png' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/figure-creator-surface.png' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/macrospin-simulator/ima-trajectory.png' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/macrospin-simulator/precession-demo.gif' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/topdock/notchhub-panel.png' | absolute_url }}</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>{{ '/project/illustrations/' | absolute_url }}</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/research/superconducting-qubit-poster.jpg' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/research/spin-orbit-coupling-light-poster.jpg' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/research/magnon-transport-coherent-poster.jpg' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/research/spin-phonon-transport-poster.jpg' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/sot-analyzer-gui-en.png' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/figure-creator-surface.png' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/macrospin-simulator/ima-trajectory.png' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/macrospin-simulator/precession-demo.gif' | absolute_url }}</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>{{ '/assets/images/project/topdock/notchhub-panel.png' | absolute_url }}</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>{{ '/news/' | absolute_url }}</loc>
