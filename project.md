@@ -9,8 +9,6 @@ description: "Research projects and scientific software by Won-Young Choi, inclu
 
 My current work focuses on quantum computing. During my Ph.D., I studied how spin and heat move through magnetic materials.
 
-[View the research illustrations and animated image gallery]({{ '/project/illustrations/' | relative_url }}).
-
 <div class="project-tabs" role="tablist" aria-label="Project categories" data-project-tabs>
   <button class="project-tab is-active" type="button" role="tab" id="tab-quantum"
           aria-selected="true" aria-controls="panel-quantum" tabindex="0">Quantum Computing</button>
